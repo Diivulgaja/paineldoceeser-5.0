@@ -840,7 +840,7 @@ const PixPaymentDetails = ({ total, customerInfo, updateCustomer, cart, createOr
     };
 
     const openWhatsApp = () => {
-        const phone = ''; // opcional: seu número para receber mensagens
+        const phone = '5548991692018';
         const message = encodeURIComponent(`Olá! Acabei de enviar o pagamento via PIX.\nPedido: *R$ ${total.toFixed(2).replace('.',',')}*\nNome: _${customerInfo.nome || '[seu nome]'}_\nVou enviar o comprovante aqui.`);
         const waUrl = phone ? `https://wa.me/${phone}?text=${message}` : `https://wa.me/?text=${message}`;
         window.open(waUrl, '_blank');
